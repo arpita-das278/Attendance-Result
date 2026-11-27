@@ -1,4 +1,4 @@
-File-Based Attendance & Result Processor
+File-Based Attendance & Result Processor:
 A browser-based Student Academic Management System
 
 Project Guide: Mrs. Sudipta Maity Sahu
